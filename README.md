@@ -1,5 +1,5 @@
-## Hi there 👋
-
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Patarrrr&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=Patarrrr&show_icons=true&include_all_commits=true&theme=dark_github)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Patarrrr&langs_count=4&theme=dark_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Patarrrr&langs_count=4&theme=dark_github)
 <!--
 **Patarrrr/Patarrrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
